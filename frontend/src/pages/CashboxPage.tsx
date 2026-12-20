@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { EntryForm } from '../components/EntryForm'
+import { db } from '../db/client'
 import { addCashEntry } from '../db/ledger'
-import { db } from '../db/schema'
 import { useI18n } from '../i18n/context'
 import { formatDate } from '../lib/date'
 

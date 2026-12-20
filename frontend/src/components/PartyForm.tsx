@@ -1,6 +1,7 @@
 import { useState, type SubmitEvent } from 'react'
+import { db } from '../db/client'
 import { addParty } from '../db/ledger'
-import { db, type Party } from '../db/schema'
+import type { Party } from '../db/schema'
 import { useI18n } from '../i18n/context'
 import { normalizePhone } from '../lib/phone'
 
