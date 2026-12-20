@@ -1,6 +1,9 @@
 import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom'
 import { Layout } from './components/Layout'
+import { UpdatePrompt } from './components/UpdatePrompt'
 import { I18nProvider } from './i18n/I18nProvider'
+import { loadSession } from './lib/session'
+import { AuthPage } from './pages/AuthPage'
 import { CashboxPage } from './pages/CashboxPage'
 import { HomePage } from './pages/HomePage'
 import { PartyPage } from './pages/PartyPage'
@@ -20,7 +23,8 @@ const router = createBrowserRouter([
 export default function App() {
   return (
     <I18nProvider>
-      <RouterProvider router={router} />
+      <UpdatePrompt />
+      {loadSession() ? <RouterProvider router={router} /> : <AuthPage />}
     </I18nProvider>
   )
 }

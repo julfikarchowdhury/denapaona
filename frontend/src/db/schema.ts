@@ -38,7 +38,7 @@ export class LedgerDatabase extends Dexie {
   entries!: EntityTable<Entry, 'id'>
   cashEntries!: EntityTable<CashEntry, 'id'>
 
-  constructor(name = 'denapaona') {
+  constructor(name: string) {
     super(name)
     this.version(1).stores({
       parties: 'id, dirty',
@@ -47,5 +47,3 @@ export class LedgerDatabase extends Dexie {
     })
   }
 }
-
-export const db = new LedgerDatabase()

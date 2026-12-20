@@ -10,7 +10,7 @@ export function UpdatePrompt() {
 
   if (!needRefresh) return null
   return (
-    <div className="update" role="status">
+    <div className="notice" role="status">
       {t.updateReady}
       <button onClick={() => void updateServiceWorker(true)}>{t.update}</button>
     </div>
